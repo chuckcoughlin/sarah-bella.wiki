@@ -1,1 +1,1 @@
-Welcome to the sarah-bella wiki! This project is in its infancy and has yet to contain anything useful. Robot is not delivered yet.
+Welcome to the sarah-bella wiki! Please refer the README and other project documentation for the latest status.
